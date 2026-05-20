@@ -1,38 +1,174 @@
-.App {
-  text-align: center;
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body{
+    width:100vw;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#141e30,#243b55);
+    overflow:hidden;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Main Box */
+.PasswordBox{
+    width:360px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    box-shadow:0 8px 32px rgba(0,0,0,0.35);
+    border:1px solid rgba(255,255,255,0.2);
+    transition:0.3s ease;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.PasswordBox:hover{
+    transform:translateY(-5px);
 }
 
-.App-link {
-  color: #61dafb;
+/* Heading */
+.PasswordBox h3{
+    text-align:center;
+    color:white;
+    margin-bottom:20px;
+    font-size:28px;
+    font-weight:600;
+    letter-spacing:1px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Input Box */
+.PasswordBox .inputbox{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:20px;
+    overflow:hidden;
+    border-radius:12px;
+    background:white;
+}
+
+.inputbox input{
+    width:100%;
+    height:45px;
+    border:none;
+    outline:none;
+    padding:0 15px;
+    font-size:16px;
+    color:#333;
+}
+
+.inputbox button{
+    width:60px;
+    height:45px;
+    border:none;
+    background:#00c6ff;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.inputbox button:hover{
+    background:#0072ff;
+}
+
+/* Password Length */
+.passlength{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:15px 0;
+    color:white;
+    font-size:16px;
+}
+
+.passlength input{
+    width:70px;
+    height:35px;
+    border:none;
+    outline:none;
+    border-radius:8px;
+    text-align:center;
+    font-size:16px;
+    background:white;
+    color:#333;
+}
+
+/* Checkboxes */
+.checkboxs{
+    margin-top:20px;
+}
+
+.checkboxs div{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:12px 0;
+    padding:10px 15px;
+    background:rgba(255,255,255,0.08);
+    border-radius:10px;
+    color:white;
+    transition:0.3s;
+}
+
+.checkboxs div:hover{
+    background:rgba(255,255,255,0.15);
+}
+
+.checkboxs div label{
+    cursor:pointer;
+    font-size:15px;
+}
+
+.checkboxs div input{
+    width:18px;
+    height:18px;
+    cursor:pointer;
+    accent-color:#00c6ff;
+}
+
+/* Generate Button */
+.generatebtn{
+    margin-top:25px;
+    display:flex;
+    justify-content:center;
+}
+
+.generatebtn button{
+    width:100%;
+    height:45px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#00c6ff,#0072ff);
+    color:white;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+.generatebtn button:hover{
+    transform:scale(1.03);
+    box-shadow:0 5px 15px rgba(0,198,255,0.5);
+}
+
+/* Responsive */
+@media(max-width:400px){
+
+    .PasswordBox{
+        width:90%;
+        padding:20px;
+    }
+
+    .PasswordBox h3{
+        font-size:24px;
+    }
 }
